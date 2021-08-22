@@ -1,6 +1,6 @@
 import cx from 'classnames';
 import React from 'react';
-import { Spin } from 'antd';
+// import { Spin } from 'antd';
 
 import { IPageBaseProps } from '@/interfaces';
 import { HtmlMeta, LazyLoadingSpin, PageWrapper } from '@/components';
@@ -23,10 +23,10 @@ export const TestLazyLoadingSpin: React.FC<IProps> = (props) => {
     >
       <HtmlMeta title={props.routeProps?.name} />
 
-      <p>123</p>
+      <h2>TestLazyLoadingSpin</h2>
 
-      {/* <LazyLoadingSpin fullscreen /> */}
-      {/* <LazyLoadingSpin style={{ color: 'red' }} /> */}
+      <LazyLoadingSpin fullscreen />
+      <LazyLoadingSpin style={{ color: 'red' }} />
     </PageWrapper>
   );
 };
